@@ -1,0 +1,6 @@
+sentence=input("enter a sentence")
+words=sentence.split()
+words.sort()
+sorted_sentence=" ".join(words)
+print("sorted sentence")
+print(sorted_sentence)
